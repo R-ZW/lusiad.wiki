@@ -4,7 +4,7 @@
 ***
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&duration=3000&pause=1000&color=FF788F&center=true&vCenter=true&width=1250&lines=Lusiad;A+Model-Based+Programming+Tool;With+change+tracking+support)](https://git.io/typing-svg)
 ***
-<details><summary><b>📘 I. Dev guide</b></summary>
+<details><summary><b>🧑‍💻 I. Dev guide</b></summary>
 
 > ✅ <a href="link">1. Prerequisites</a><br>
 > ⚙️ <a href="link">2. Environment setup</a><br>
