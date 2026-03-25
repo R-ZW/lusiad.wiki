@@ -1,5 +1,5 @@
 
-<img width="1250" height="400" alt="background" src="https://github.com/user-attachments/assets/ac6c2c5e-2895-4514-a7ab-312016b20488" />
+<img width="1250" height="350" alt="background" src="https://github.com/user-attachments/assets/ac6c2c5e-2895-4514-a7ab-312016b20488" />
 
 ***
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&duration=3000&pause=1000&color=FF788F&center=true&vCenter=true&width=1250&lines=Lusiad;A+Model-Based+Programming+Tool;With+change+tracking+support)](https://git.io/typing-svg)
