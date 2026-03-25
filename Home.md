@@ -13,7 +13,7 @@
 </details>
 
 
-<details><summary><b>🧠 II. Technical documentation</b></summary>
+<details><summary><b>📝 II. Technical documentation</b></summary>
 
 > <details><summary><b>📌 1. Project Overview </b></summary>
 > ➤ 📝 <a href="link">1.1. Description & Objectives</a><br>
